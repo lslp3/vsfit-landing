@@ -537,3 +537,17 @@ h1, h2, h3 { font-family: 'Sora', sans-serif; letter-spacing: -.02em; }
   .reveal { opacity: 1; transform: none; }
   .phone-hero { transform: rotate(-6deg); }
 }
+
+/* Esconde a imagem do mockup apenas no celular */
+@media (max-width: 768px) {
+  .hero-image,
+  .mockup,
+  .phone-mockup,
+  .hero-img,
+  img[src*="mockup"],
+  img[src*="phone"],
+  .hero-visual,
+  .phone-hero {
+    display: none !important;
+  }
+}
