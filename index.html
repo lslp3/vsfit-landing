@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <title>VSFIT Personal — App para Personal Trainers | Treinos, evolução e gestão de alunos</title>
+  <meta name="description" content="O VSFIT Personal transforma seu acompanhamento como personal trainer em uma experiência profissional — para você e para seus alunos." />
+  <meta name="theme-color" content="#0A0B0E" />
+
+  <!-- Open Graph / Twitter Card: imagem já existente na pasta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VSFIT Personal — App para Personal Trainers" />
+  <meta property="og:description" content="O VSFIT Personal transforma seu acompanhamento como personal trainer em uma experiência profissional — para você e para seus alunos." />
+  <meta property="og:image" content="assets/screenshots/vsfit_personal_banner_1024x500.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VSFIT Personal — App para Personal Trainers" />
+  <meta name="twitter:description" content="O VSFIT Personal transforma seu acompanhamento como personal trainer em uma experiência profissional — para você e para seus alunos." />
+  <meta name="twitter:image" content="assets/screenshots/vsfit_personal_banner_1024x500.png" />
+
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+
+  <!-- Única dependência externa permitida: as mesmas fontes do app -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body id="topo">
+  <!-- ===================== HEADER FIXO ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="VSFIT Personal — voltar ao início">
+        <img src="assets/logo.png" width="1836" height="857" alt="VSFIT Personal" />
+        <span class="brand-wordmark" aria-hidden="true"><strong>VSFIT</strong> Personal</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" data-link="pwa">Instalar grátis</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker reveal">APLICATIVO PARA PERSONAL TRAINERS</p>
+          <h1 id="hero-title" class="reveal">Seus alunos, seus treinos, sua evolução. Tudo em um só lugar.</h1>
+          <p class="hero-sub reveal">
+            O VSFIT Personal transforma seu acompanhamento como personal trainer
+            em uma experiência profissional — para você e para seus alunos.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" data-link="pwa">Instalar o app grátis</a>
+            <a class="btn btn-ghost" data-link="apk">Baixar APK · Android</a>
+          </div>
+
+          <ul class="trust reveal" aria-label="Vantagens para começar">
+            <li>✔ Grátis para começar</li>
+            <li>✔ Sem cartão de crédito</li>
+            <li>✔ Android e iPhone</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Tela do app VSFIT Personal com treinos">
+          <div class="phone phone-hero">
+            <span class="notch" aria-hidden="true"></span>
+            <img src="assets/screenshots/treinos-portrait.png" width="1245" height="2359"
+                 alt="Tela de prescrição de treinos do VSFIT Personal" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BENEFÍCIOS ===================== -->
+    <section id="beneficios" class="section" aria-labelledby="beneficios-title">
+      <div class="container">
+        <header class="section-head reveal-group">
+          <p class="kicker reveal">FEITO PARA QUEM TREINA DE VERDADE</p>
+          <h2 id="beneficios-title" class="reveal">Tudo o que seu acompanhamento precisa.</h2>
+        </header>
+
+        <div class="grid-benefits reveal-group">
+          <article class="card benefit reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 9v6M8 7v10M16 7v10M20 9v6M8 12h8" />
+              </svg>
+            </span>
+            <h3>Prescrição inteligente</h3>
+            <p>Monte treinos com drop-set, bi-set, tri-set e sequências combinadas em minutos.</p>
+          </article>
+
+          <article class="card benefit reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19V9m5 10V5m5 14v-7m5 7V7M3 21h18" />
+              </svg>
+            </span>
+            <h3>Evolução visível</h3>
+            <p>Medidas, fotos de antes e depois e gráficos de performance de cada aluno.</p>
+          </article>
+
+          <article class="card benefit reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12a8 8 0 0 1 13.7-5.6L20 8M20 4v4h-4M20 12a8 8 0 0 1-13.7 5.6L4 16M4 20v-4h4" />
+              </svg>
+            </span>
+            <h3>Constância sem esforço</h3>
+            <p>Histórico de sessões, volume total e lembretes para nenhum aluno desaparecer.</p>
+          </article>
+
+          <article class="card benefit reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="3" width="10" height="18" rx="2" />
+                <rect x="2" y="7" width="5" height="10" rx="1.5" />
+                <rect x="17" y="7" width="5" height="10" rx="1.5" />
+                <path d="M11 18h2" />
+              </svg>
+            </span>
+            <h3>Em qualquer celular</h3>
+            <p>Instale como app no Android e no iPhone ou use direto no navegador.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO FUNCIONA ===================== -->
+    <section id="como-funciona" class="section" aria-labelledby="como-title">
+      <div class="container">
+        <header class="section-head reveal-group">
+          <p class="kicker reveal">COMO FUNCIONA</p>
+          <h2 id="como-title" class="reveal">Do programa à evolução em três passos.</h2>
+        </header>
+
+        <ol class="steps reveal-group">
+          <li class="step reveal">
+            <span class="step-number">1</span>
+            <h3>Crie o programa</h3>
+            <p>Monte a divisão de treinos com exercícios, séries, técnicas e cargas.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-number">2</span>
+            <h3>Envie para o aluno</h3>
+            <p>O aluno recebe o treino no celular dele, com tudo explicado.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-number">3</span>
+            <h3>Acompanhe a evolução</h3>
+            <p>Veja cargas, volume e medidas evoluindo sessão a sessão.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SCREENSHOTS ===================== -->
+    <section id="screenshots" class="section" aria-labelledby="screens-title">
+      <div class="container">
+        <header class="section-head reveal-group">
+          <p class="kicker reveal">NA PALMA DA MÃO</p>
+          <h2 id="screens-title" class="reveal">Veja o app por dentro.</h2>
+        </header>
+      </div>
+
+      <div class="carousel reveal" aria-label="Telas do VSFIT Personal">
+        <figure class="shot">
+          <div class="phone">
+            <span class="notch" aria-hidden="true"></span>
+            <img src="assets/screenshots/alunos-portrait.png" width="1245" height="2359" loading="lazy"
+                 alt="Tela de gestão completa de alunos" />
+          </div>
+          <figcaption>Gestão completa de alunos</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="phone">
+            <span class="notch" aria-hidden="true"></span>
+            <img src="assets/screenshots/treinos-portrait.png" width="1245" height="2359" loading="lazy"
+                 alt="Tela de prescrição de treinos personalizada" />
+          </div>
+          <figcaption>Prescrição de treinos personalizada</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="phone">
+            <span class="notch" aria-hidden="true"></span>
+            <img src="assets/screenshots/sessoes-portrait.png" width="1245" height="2359" loading="lazy"
+                 alt="Tela de histórico de sessões detalhado" />
+          </div>
+          <figcaption>Histórico de sessões detalhado</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="phone">
+            <span class="notch" aria-hidden="true"></span>
+            <img src="assets/screenshots/medida-portrait.png" width="1245" height="2359" loading="lazy"
+                 alt="Tela de evolução corporal" />
+          </div>
+          <figcaption>Evolução corporal</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="phone">
+            <span class="notch" aria-hidden="true"></span>
+            <img src="assets/screenshots/performance-portrait.png" width="1245" height="2359" loading="lazy"
+                 alt="Tela de análise de performance e cargas" />
+          </div>
+          <figcaption>Análise de performance e cargas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== PLANOS ===================== -->
+    <section id="planos" class="section" aria-labelledby="planos-title">
+      <div class="container">
+        <header class="section-head reveal-group">
+          <p class="kicker reveal">PLANOS</p>
+          <h2 id="planos-title" class="reveal">Comece grátis. Escale quando quiser.</h2>
+        </header>
+
+        <div class="grid-plans reveal-group">
+          <article class="card plan reveal">
+            <h3>Grátis</h3>
+            <p class="price">R$0/mês</p>
+            <p class="plan-desc">Para começar a organizar seus alunos hoje.</p>
+            <ul class="features">
+              <li>Até 2 alunos ativos</li>
+              <li>Criação de treinos</li>
+              <li>Registro de sessões</li>
+              <li>Suporte por e-mail</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" data-link="pwa">Começar grátis</a>
+          </article>
+
+          <article class="card plan plan-pro reveal">
+            <span class="badge">MAIS POPULAR</span>
+            <h3>Pro</h3>
+            <p class="price">R$ 49,90/mês</p>
+            <p class="plan-desc">Para quem vive de treino e quer escala.</p>
+            <ul class="features">
+              <li>Alunos ilimitados</li>
+              <li>Evolução corporal com fotos</li>
+              <li>Gráficos de performance</li>
+              <li>Análise de volume e frequência</li>
+              <li>Suporte prioritário no WhatsApp</li>
+            </ul>
+            <a class="btn btn-primary btn-block" data-link="pwa">Instalar e assinar no app</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <header class="section-head reveal-group">
+          <p class="kicker reveal">PERGUNTAS FREQUENTES</p>
+          <h2 id="faq-title" class="reveal">Antes de instalar.</h2>
+        </header>
+
+        <div class="faq reveal">
+          <details>
+            <summary>Funciona no iPhone?</summary>
+            <div class="faq-answer"><p>Sim. O VSFIT instala direto pelo navegador (PWA), sem precisar de App Store. Em 2 toques o ícone aparece na tela inicial.</p></div>
+          </details>
+          <details>
+            <summary>Preciso pagar para começar?</summary>
+            <div class="faq-answer"><p>Não. O plano gratuito permite até 2 alunos ativos, sem cartão de crédito.</p></div>
+          </details>
+          <details>
+            <summary>Meus dados e dos meus alunos estão seguros?</summary>
+            <div class="faq-answer"><p>Sim. Tudo é armazenado em nuvem criptografada, em conformidade com a LGPD. Veja nossa <a data-link="privacidade">Política de Privacidade</a>.</p></div>
+          </details>
+          <details>
+            <summary>Como o aluno recebe o treino?</summary>
+            <div class="faq-answer"><p>O aluno instala o app, entra com o e-mail cadastrado por você e vê os treinos prescritos prontos para executar.</p></div>
+          </details>
+          <details>
+            <summary>Posso cancelar quando quiser?</summary>
+            <div class="faq-answer"><p>Sim. A assinatura Pro é mensal e pode ser cancelada a qualquer momento, sem multa.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section id="comece" class="section section-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <p class="kicker">COMECE AGORA</p>
+          <h2 id="cta-title">Pronto para profissionalizar seus treinos?</h2>
+          <p class="cta-sub">Comece grátis hoje e sinta a diferença já na primeira semana com seus alunos.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" data-link="pwa">Instalar o app grátis</a>
+            <a class="btn btn-ghost" data-link="whatsapp">Falar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#topo" aria-label="VSFIT Personal — voltar ao início">
+        <img src="assets/logo.png" width="1836" height="857" alt="VSFIT Personal" />
+      </a>
+
+      <p class="copyright">VSFIT Personal © 2026</p>
+
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a data-link="privacidade">Política de Privacidade</a>
+        <a data-link="whatsapp">WhatsApp</a>
+        <a data-link="email">vsfitgym@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Barra fixa de ações em telas pequenas -->
+  <nav class="mobile-cta" aria-label="Ações rápidas">
+    <a class="btn btn-primary btn-block" data-link="pwa">Instalar</a>
+    <a class="btn btn-ghost btn-block" data-link="whatsapp">WhatsApp</a>
+  </nav>
+</body>
+</html>
